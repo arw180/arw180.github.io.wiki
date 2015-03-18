@@ -8,6 +8,8 @@
 * Remotes are simply an alias that store the url of repositories. You can see what url belongs to each remote by using `git remote -v`. `origin` is the default name of the default remote 
 
 ## Important setup
+* Ensure your git is up to date
+`git --version`
 * Setting a value
 `git config --global <setting> <value>`
 * Getting a value
@@ -55,6 +57,17 @@
 1. bump the version in `package.json` or whatever else keeps track of the version
 2. `git commit -am "update version"; git tag -a "release-1.2.3"; git push --follow-tags` (this will only push tags referencing commits on the branch being pushed)
 
+## Other Useful Things
+* to revert a single commit (creates a new commit that is the inverse of the one provided)
+`git revert <commit>`
+* reset to latest from origin
+`git fetch --all; git reset --hard origin/<branch>`
+* reset your branch to a given commit
+  * `git reset --hard <commit>` OR 
+  * `git reflog; git reset --hard HEAD@{#}`
 
-
-## Undo
+git blame
+git grep
+gitk
+cherry-pick
+stash
