@@ -2,9 +2,10 @@
 * Workflows: https://www.atlassian.com/git/tutorials/comparing-workflows
 * Commit Conventions: https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md
 * Rebase vs Merge: https://www.atlassian.com/git/tutorials/merging-vs-rebasing/workflow-walkthrough
-  * merge commits: good on master, develop, or longer-lived branches. bad everywhere else!
+  * merge commits: good on master, develop, or longer-lived branches. bad everywhere else
 * The Golden Rule of Rebasing: Never rebase public branches used by others
 * Except very rare circumstances, the only acceptable time to force-push is on feature branches made public for backup or situational awareness purposes
+* Remotes are simply an alias that store the url of repositories. You can see what url belongs to each remote by using git remote -v
 
 ## Important setup
 * Setting a value
@@ -25,6 +26,8 @@
 ## Day to Day
 * Create a new branch
 `git checkout -b issue-123-my-feature`
+* Push your branch to the remote (for backup and sharing) and track it
+`git push -u origin issue-123-my-feature`
 * Catch up your feature branch to the latest
 `git pull; get rebase master`
 * Prepare to issue PR - cleanup
@@ -41,5 +44,12 @@
   * top half is the branch you're merging **into**, bottom half is from the commit you're trying to merge in
   * for a a `git pull`, top half is your local changes, bottom half is remote changes
   * for a `git rebase master` (effectively merging your local changes into master), top half shows upstream changes, bottom half shows your local changes
+
+## Branch Naming Conventions
+* develop and master for historic branches
+* issue-###-helpful-text for feature branches
+* release-0.1.2 for release branches
+* hotfix-### for hotfix/maintenance branches
+
 
 ## Undo
