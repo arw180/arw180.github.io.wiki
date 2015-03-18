@@ -4,7 +4,6 @@
 * Rebase vs Merge: https://www.atlassian.com/git/tutorials/merging-vs-rebasing/workflow-walkthrough
 * The Golden Rule of Rebasing: Never rebase public branches used by others
 * Except very rare circumstances, the only acceptable time to force-push is on feature branches made public for backup or situational awareness purposes
-* 
 
 ## Important setup
 * Setting a value
@@ -30,12 +29,16 @@
 * Prepare to issue PR - cleanup
 `git rebase -i HEAD~5` (or however many commits you have). Use reword, fixup
 * Issue PR, comment on PR, merge PR to master: GitHub
+* If you do merge to master manually (`git merge issue-123-my-feature --no-ff`), be sure to use the `--no-ff` flag to prevent a potential fast-forward merge. For a graphical explanation of the difference: http://i.stack.imgur.com/FMD5h.png
 * Delete a local branch
 `git branch -d issue-123-my-feature`
 * Delete a remote branch
 `git push origin --delete issue-123-my-feature`
 
 ### Merge Conflicts
-
+* How to read merge conflict markers: https://wincent.com/wiki/Understanding_Git_conflict_markers
+  * top half is the branch you're merging **into**, bottom half is from the commit you're trying to merge in
+  * for a a `git pull`, top half is your local changes, bottom half is remote changes
+  * for a `git rebase master` (effectively merging your local changes into master), top half shows upstream changes, bottom half shows your local changes
 
 ## Undo
