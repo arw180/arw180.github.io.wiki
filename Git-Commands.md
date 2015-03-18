@@ -71,9 +71,30 @@
   * create a new branch from the current one and then reset the other branch to the last desired commit (for example, if you made commits on master that should have been made on a feature branch)
 * reset changes to a file
 `git checkout -- <fileName>`
+* modify the previous commit message
+`git commit --amend`
 
-git blame
-git grep
-gitk
-cherry-pick
-stash
+## Other Useful Stuff
+* Stash changes
+  * `git stash`
+  * `git stash pop`
+* checkout a remote branch
+`git checkout -b <localBranchName> origin/<remoteBranchName>`
+* who f'ed it up?
+`git blame`
+
+## Diffs and Logs
+* notation: <rev1>..<rev2>
+  * Include commits that are reachable from <rev2> but exclude those that are reachable from <rev1>. When either <rev1> or <rev2> is omitted, it defaults to HEAD
+* view a commit and its changes
+`git show <commit>`
+* Show commits on local feature branch not yet on master
+`git log origin/master..HEAD`
+* show commits on origin/master that aren't on a feature branch yet
+`git log HEAD..origin/master`
+
+## Other Git Tools
+* git grep - grep in tracked files
+* gitk - GUI for viewing history
+* TODO: cherry-pick
+
