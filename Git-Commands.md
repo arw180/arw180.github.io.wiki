@@ -5,7 +5,7 @@
   * merge commits: good on master, develop, or longer-lived branches. bad everywhere else
 * The Golden Rule of Rebasing: Never rebase public branches used by others
 * Except very rare circumstances, the only acceptable time to force-push is on feature branches made public for backup or situational awareness purposes
-* Remotes are simply an alias that store the url of repositories. You can see what url belongs to each remote by using git remote -v
+* Remotes are simply an alias that store the url of repositories. You can see what url belongs to each remote by using `git remote -v`. `origin` is the default name of the default remote 
 
 ## Important setup
 * Setting a value
