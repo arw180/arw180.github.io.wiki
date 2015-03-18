@@ -2,6 +2,7 @@
 * Workflows: https://www.atlassian.com/git/tutorials/comparing-workflows
 * Commit Conventions: https://github.com/ajoslin/conventional-changelog/blob/master/CONVENTIONS.md
 * Rebase vs Merge: https://www.atlassian.com/git/tutorials/merging-vs-rebasing/workflow-walkthrough
+  * merge commits: good on master, develop, or longer-lived branches. bad everywhere else!
 * The Golden Rule of Rebasing: Never rebase public branches used by others
 * Except very rare circumstances, the only acceptable time to force-push is on feature branches made public for backup or situational awareness purposes
 
