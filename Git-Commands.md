@@ -57,14 +57,20 @@
 1. bump the version in `package.json` or whatever else keeps track of the version
 2. `git commit -am "update version"; git tag -a "release-1.2.3"; git push --follow-tags` (this will only push tags referencing commits on the branch being pushed)
 
-## Other Useful Things
+## Undo Things
 * to revert a single commit (creates a new commit that is the inverse of the one provided)
 `git revert <commit>`
-* reset to latest from origin
+* reset to latest from origin (also used to update a local branch when remote history was changed)
 `git fetch --all; git reset --hard origin/<branch>`
 * reset your branch to a given commit
   * `git reset --hard <commit>` OR 
   * `git reflog; git reset --hard HEAD@{#}`
+* remove all files from staging (replace `--` with filename to unstage a file)
+`git reset HEAD -- .`
+* move commits from one branch to another one
+  * create a new branch from the current one and then reset the other branch to the last desired commit (for example, if you made commits on master that should have been made on a feature branch)
+* reset changes to a file
+`git checkout -- <fileName>`
 
 git blame
 git grep
