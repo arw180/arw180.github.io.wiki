@@ -55,7 +55,7 @@
 
 ## Creating a Release
 1. bump the version in `package.json` or whatever else keeps track of the version
-2. `git commit -am "update version"; git tag -a "release-1.2.3"; git push --follow-tags` (this will only push tags referencing commits on the branch being pushed)
+2. `git commit -am "update version"; git tag -a "v1.2.3"; git push --follow-tags` (this will only push tags referencing commits on the branch being pushed)
 
 ## Undo Things
 * to revert a single commit (creates a new commit that is the inverse of the one provided)
