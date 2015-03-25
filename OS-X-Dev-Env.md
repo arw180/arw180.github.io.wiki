@@ -5,6 +5,7 @@ Zsh, Iterm2, Sublime Text, Spectacle
 * https://gist.github.com/kevin-smets/8568070
 * http://lifehacker.com/5826055/make-your-keyboard-keys-repeat-properly-when-held-down-in-mac-os-x-lion
 * http://spectacleapp.com/
+* http://apple.stackexchange.com/questions/9659/what-window-management-options-exist-for-os-x
 
 ## zsh
 * hotkey to toggle bring to front/hide: `OPT-SP`
