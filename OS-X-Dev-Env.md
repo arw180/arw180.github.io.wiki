@@ -44,3 +44,7 @@ Zsh, Iterm2, Sublime Text, Spectacle
 
 ## Postman, etc
 
+## Window Layout
+* Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs, multiple ST windows all resized to top 2/3
+* CMD+TAB to switch between the two
+
