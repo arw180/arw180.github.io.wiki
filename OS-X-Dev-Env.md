@@ -19,6 +19,7 @@ Zsh, Iterm2, Sublime Text
 * npm
 
 ## Sublime Text
+* http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
 * use arrow keys to nav sidebar: `CTRL+0`, `ESC` to leave
 * cycle through windows: `CMD+``
 
