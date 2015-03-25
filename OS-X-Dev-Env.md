@@ -1,9 +1,10 @@
-Zsh, Iterm2, Sublime Text
+Zsh, Iterm2, Sublime Text, Spectacle
 
 ## Links
 * http://mikebuss.com/2014/02/02/a-beautiful-productive-terminal-experience/
 * https://gist.github.com/kevin-smets/8568070
 * http://lifehacker.com/5826055/make-your-keyboard-keys-repeat-properly-when-held-down-in-mac-os-x-lion
+* http://spectacleapp.com/
 
 ## zsh
 * hotkey to toggle bring to front/hide: `OPT-SP`
