@@ -3,6 +3,7 @@ Zsh, Iterm2, Sublime Text
 ## Links
 * http://mikebuss.com/2014/02/02/a-beautiful-productive-terminal-experience/
 * https://gist.github.com/kevin-smets/8568070
+* http://lifehacker.com/5826055/make-your-keyboard-keys-repeat-properly-when-held-down-in-mac-os-x-lion
 
 ## zsh
 * hotkey to toggle bring to front/hide: `OPT-SP`
@@ -20,8 +21,19 @@ Zsh, Iterm2, Sublime Text
 
 ## Sublime Text
 * http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
+* enable vintage (vim): https://www.sublimetext.com/docs/3/vintage.html
 * use arrow keys to nav sidebar: `CTRL+0`, `ESC` to leave
 * cycle through windows: `CMD+``
+* GoTo anything: CMD+P
+  * #term (find term in matching file)
+  * :line_num (got to line number in matching file)
+* toggle sidebar: CTRL+K,CTRL+B
+* Command Palette: CMD+SHIFT+P
+* close tab: CMD+W
+* goto line number: CTRL+G
+* goto matching bracket: CTRL+M
+* change tab focus: CTRL+TAB
+* switch window pane focus: CMD+K,CMD+left/right
 
 ## gitk
 
