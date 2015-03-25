@@ -34,6 +34,7 @@ Zsh, Iterm2, Sublime Text
 * goto matching bracket: CTRL+M
 * change tab focus: CTRL+TAB
 * switch window pane focus: CMD+K,CMD+left/right
+* cycle through all tabs (across panes): CMD+SHIFT+]
 
 ## gitk
 
