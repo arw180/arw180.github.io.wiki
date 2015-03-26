@@ -1,4 +1,4 @@
-Zsh, Iterm2, Sublime Text, Spectacle
+Zsh, Iterm2, Sublime Text
 
 ## Links
 * http://mikebuss.com/2014/02/02/a-beautiful-productive-terminal-experience/
@@ -51,6 +51,6 @@ A much nicer looking alternative to `gitk` for OS X. Be sure to enable terminal 
 * Cocoa Rest Client - doesn't prettyPrint JSON if MIME type isn't `application/json` :(
 
 ## Window Layout
-* Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs, multiple ST windows all resized to top 2/3
+* Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs
 * CMD+TAB to switch between the two
 
