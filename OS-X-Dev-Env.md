@@ -43,7 +43,7 @@ Use Projects and switch between them to avoid having many windows open at one ti
 * switch project: CMD+CTRL+P
 
 ## GitX
-A much nicer looking alternative to `gitk` for OS X. Be sure to enable terminal access so you can `gitx` from any repo in the terminal. http://gitx.frim.nl/index.html
+A much nicer looking alternative to `gitk` for OS X. Be sure to enable terminal access so you can `gitx` from any repo in the terminal. http://gitx.frim.nl/index.html. I use this almost exclusively for viewing graphical branch history, otherwise it's the CLI
 
 ## Vagrant and rsync
 
