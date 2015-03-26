@@ -22,7 +22,7 @@ Zsh, Iterm2, Sublime Text, Spectacle
 * npm
 
 ## Sublime Text
-Use Projects and switch between them to avoid having many windows open at one time. This requires you explicitly save a project file, which can either go in the same directory as the project itself, or somewhere else completely. I'm creating a single directly of all sublime project files, since I don't care to have them under source control. 
+Use Projects and switch between them to avoid having many windows open at one time. This requires you explicitly save a project file, which can either go in the same directory as the project itself, or somewhere else completely. I'm creating a single directly of all sublime project files, since I don't care to have them under source control. This means that in addition to cloning the repos, you must also create a new Sublime project file and save it off as part of the workflow 
 
 * http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
 * enable vintage (vim): https://www.sublimetext.com/docs/3/vintage.html
