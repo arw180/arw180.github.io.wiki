@@ -22,10 +22,12 @@ Zsh, Iterm2, Sublime Text, Spectacle
 * npm
 
 ## Sublime Text
+Use Projects and switch between them to avoid having many windows open at one time. This requires you explicitly save a project file, which can either go in the same directory as the project itself, or somewhere else completely. I'm creating a single directly of all sublime project files, since I don't care to have them under source control. 
+
 * http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
 * enable vintage (vim): https://www.sublimetext.com/docs/3/vintage.html
 * use arrow keys to nav sidebar: `CTRL+0`, `ESC` to leave
-* cycle through windows: `CMD+``
+* cycle through windows (BUT TRY TO AVOID THIS): `CMD+`` 
 * GoTo anything: CMD+P
   * #term (find term in matching file)
   * :line_num (got to line number in matching file)
@@ -37,12 +39,14 @@ Zsh, Iterm2, Sublime Text, Spectacle
 * change tab focus: CTRL+TAB
 * switch window pane focus: CMD+K,CMD+left/right
 * cycle through all tabs (across panes): CMD+SHIFT+]
+* switch project: CMD+CTRL+P
 
 ## gitk
 
 ## Vagrant and rsync
 
 ## Postman, etc
+* Cocoa Rest Client - doesn't prettyPrint JSON if MIME type isn't `application/json` :(
 
 ## Window Layout
 * Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs, multiple ST windows all resized to top 2/3
