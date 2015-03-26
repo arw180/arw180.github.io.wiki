@@ -22,7 +22,8 @@ Zsh, Iterm2, Sublime Text, Spectacle
 * npm
 
 ## Sublime Text
-Use Projects and switch between them to avoid having many windows open at one time. This requires you explicitly save a project file, which can either go in the same directory as the project itself, or somewhere else completely. I'm creating a single directly of all sublime project files, since I don't care to have them under source control. This means that in addition to cloning the repos, you must also create a new Sublime project file and save it off as part of the workflow 
+### Projects
+Use Projects and switch between them to avoid having many windows open at one time. This requires you explicitly save a project file, which can either go in the same directory as the project itself, or somewhere else completely. I'm creating a single directly of all sublime project files, since I don't care to have them under source control. This means that in addition to cloning the repos, you must also create a new Sublime project file and save it off as part of the workflow. Note that you **cannot** have windows open to the other projects at the same time, else they won't show up in the Quick Switch Project list. http://www.joshuawinn.com/understanding-projects-in-sublime-text-saving-switching-etc/
 
 * http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
 * enable vintage (vim): https://www.sublimetext.com/docs/3/vintage.html
@@ -41,7 +42,8 @@ Use Projects and switch between them to avoid having many windows open at one ti
 * cycle through all tabs (across panes): CMD+SHIFT+]
 * switch project: CMD+CTRL+P
 
-## gitk
+## GitX
+A much nicer looking alternative to `gitk` for OS X. Be sure to enable terminal access so you can `gitx` from any repo in the terminal. http://gitx.frim.nl/index.html
 
 ## Vagrant and rsync
 
