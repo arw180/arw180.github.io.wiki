@@ -45,7 +45,14 @@ Use Projects and switch between them to avoid having many windows open at one ti
 ## GitX
 A much nicer looking alternative to `gitk` for OS X. Be sure to enable terminal access so you can `gitx` from any repo in the terminal. http://gitx.frim.nl/index.html. I use this almost exclusively for viewing graphical branch history, otherwise it's the CLI
 
-## Vagrant and rsync
+## Vagrant
+* Install Vagrant and VirtualBox on OS X
+
+Vagrant's `rsync` capability is highly useful:
+
+1. Add something like this to the `Vangrantfile`: `  config.vm.synced_folder "~/ozp/", "/home/vagrant/ozp", type: "rsync"` (default rsync options are good): http://docs.vagrantup.com/v2/synced-folders/rsync.html
+2. Run `vagrant rsync` to rsync changes
+3. Move files on Vagrant box to wherever they need to be 
 
 ## Postman, etc
 * Cocoa Rest Client - doesn't prettyPrint JSON if MIME type isn't `application/json` :(
