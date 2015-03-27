@@ -54,10 +54,13 @@ Vagrant's `rsync` capability is highly useful:
 2. Run `vagrant rsync` to rsync changes
 3. Move files on Vagrant box to wherever they need to be 
 
-## Postman, etc
-* Cocoa Rest Client - doesn't prettyPrint JSON if MIME type isn't `application/json` :(
+## Postman REST Client
+Postman is now packaged as a Chrome App (packaged app) and it's awesome
 
 ## Window Layout
 * Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs
 * CMD+TAB to switch between the two
+
+## Git
+See Git Commands wiki page
 
