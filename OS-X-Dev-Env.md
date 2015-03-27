@@ -57,9 +57,12 @@ Vagrant's `rsync` capability is highly useful:
 ## Postman REST Client
 Postman is now packaged as a Chrome App (packaged app) and it's awesome
 
-## Window Layout
-* Sublime Text top 2/3, Iterm2 bottom 1/3. Single zsh window w/ multiple tabs
+## Window Layout w/ BetterSnapTool ($1.99)
+* Configure BetterSnapTool to use custom snap areas, approx top 75%, bottom 25%, full width on each
+* Use Sublime Text in the top, zsh terminal in the bottom (w/ multiple tabs)
 * CMD+TAB to switch between the two
+
+BetterSnapTool also has handy shortcuts to make the selected window take up halves, thirds, or quarters of the screen
 
 ## Git
 See Git Commands wiki page
