@@ -27,6 +27,7 @@ Use Projects and switch between them to avoid having many windows open at one ti
 
 * http://sublime-text-unofficial-documentation.readthedocs.org/en/latest/file_management/file_management.html
 * enable vintage (vim): https://www.sublimetext.com/docs/3/vintage.html
+* theme: https://github.com/jamiewilson/predawn
 * use arrow keys to nav sidebar: `CTRL+0`, `ESC` to leave
 * cycle through windows (BUT TRY TO AVOID THIS): `CMD+`` 
 * GoTo anything: CMD+P
