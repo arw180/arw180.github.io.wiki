@@ -73,6 +73,11 @@
 `git checkout -- <fileName>`
 * modify the previous commit message
 `git commit --amend`
+* declare branch bankruptcy (move changes from one branch to a new branch, collapsed into a single commit)
+  * git checkout master
+  * git checkout -b cleaned_up_branch
+  * git merge --squash private_feature_branch
+  * git reset
 
 ## Other Useful Stuff
 * Stash changes
