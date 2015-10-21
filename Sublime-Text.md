@@ -35,7 +35,7 @@ Find, find all, add next
 
 # View
 ## Sidebar
-`ctrl`+ `0` - focus on sidebar, using arrows to navigate
+`ctrl`+ `0` - focus on sidebar, using arrows to navigate. `esc` to return focus to file
 ## Minimap
 ## Tabs
 ## Status Bar
