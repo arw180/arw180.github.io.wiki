@@ -35,24 +35,39 @@
 ## Word Wrap/Ruler
 ## Spelling/Dictionary
 
-## windows, tabs, split screen
+# Find
+## Intra-File Find
+Find, next, previous, incremental
+## Replace
+## Quick Find
+Find, find all, add next
+## Use Selection for Find/Replace
+## Find in Files
+## Find Results
 
-## save, open, close
+# Selection
+(largely vim)
 
-## folding
+# Edit
+(largely vim
+## Undo
+## Cut, Copy, Paste
+## Line
+## Comment
+## Text
+## Tag
+## Mark
+## Code Folding
+## Convert Case
+## Wrap
+## Show Completions
+## Special Characters
 
-## packages
+# File
+## Save, Open, Close
+## Revert
 
-## command palette
+# Preferences
+## Settings
 
-## settings
-
-## spelling
-
-## git integration
-
-## sidebar
-
-## code snippets
-
-## 
+## Packages
