@@ -59,6 +59,7 @@ Layout supports multiple rows, multiple columns, or both (grid)
 Each column/row in a layout is a group. A layout with two columns has two groups
 * `ctrl`+`1`: Focus on Group 1
 * `ctrl`+`sft`+`1`: Move file to Group 1
+
 ## Syntax
 Set the syntax for a file. Usually this should get picked up from the file extension
 ## Indentation
