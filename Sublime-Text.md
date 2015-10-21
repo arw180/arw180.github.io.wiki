@@ -3,6 +3,7 @@
 
 # File
 ## Save, Open, Close
+`cmd` + `W`: close file
 ## Revert
 
 # Edit
@@ -35,14 +36,26 @@ Find, find all, add next
 
 # View
 ## Sidebar
-`ctrl`+ `0` - focus on sidebar, using arrows to navigate. `esc` to return focus to file
+SideBarEnhancements plugin adds lots of extra options with right click (no kb shortcut)
+
+`ctrl`+`0`: focus on sidebar, using arrows to navigate. `esc` to return focus to file
 ## Minimap
+Visual display of file on the far right
 ## Tabs
+Show/Hide tabs to get more vertical screen space. The file name is shown in the title bar, so the tabs are largely unnecessary. More useful when using layouts with multiple columns
 ## Status Bar
+Shows things like vim mode, Git branch info, current line/column, file syntax, etc. Very useful, keep it on
 ## Console
+An embedded Python console that can be used as a debugger and to see more information about what ST is doing
 ## Git Gutter
 ## Full Screen
+`ctrl`+`cmd`+`F`: toggle full screen mode
 ## Layout
+Layout supports multiple rows, multiple columns, or both (grid)
+
+* `opt`+`cmd`+`2`: two column layout
+* `opt`+`cmd`+`sft`+`2`: 2 row layout
+
 ## Group
 ## Syntax
 ## Indentation
