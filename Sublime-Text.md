@@ -3,11 +3,11 @@
 
 # File
 ## Save, Open, Close
-`cmd` + `W`: close file
+`cmd`+`W`: close file
 ## Revert
 
 # Edit
-(largely vim
+(largely vim)
 ## Undo
 ## Cut, Copy, Paste
 ## Line
@@ -52,12 +52,15 @@ An embedded Python console that can be used as a debugger and to see more inform
 `ctrl`+`cmd`+`F`: toggle full screen mode
 ## Layout
 Layout supports multiple rows, multiple columns, or both (grid)
-
 * `opt`+`cmd`+`2`: two column layout
 * `opt`+`cmd`+`sft`+`2`: 2 row layout
 
 ## Group
+Each column/row in a layout is a group. A layout with two columns has two groups
+* `ctrl`+`1`: Focus on Group 1
+* `ctrl`+`sft`+`1`: Move file to Group 1
 ## Syntax
+Set the syntax for a file. Usually this should get picked up from the file extension
 ## Indentation
 ## Line Endings
 ## Word Wrap/Ruler
