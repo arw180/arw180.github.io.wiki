@@ -1,23 +1,37 @@
-# Goto
-## Anything
-## Symbol
-## Definition
+# Preferences
+## Settings
+
+# File
+## Save, Open, Close
+## Revert
+
+# Edit
+(largely vim
+## Undo
+## Cut, Copy, Paste
 ## Line
-## Jump Back/Forward
-## Previous Change/Next Change
-## Switch File
-### Stack
-## Scroll
-## Bookmarks
-## Jump to Matching Bracket
+## Comment
+## Text
+## Tag
+## Mark
+## Code Folding
+## Convert Case
+## Wrap
+## Show Completions
+## Special Characters
 
-# Project
-## Workspace
+# Selection
+(largely vim)
 
-# Tools
-## Command Palette
-## Git
-## Code Snippets
+# Find
+## Intra-File Find
+Find, next, previous, incremental
+## Replace
+## Quick Find
+Find, find all, add next
+## Use Selection for Find/Replace
+## Find in Files
+## Find Results
 
 # View
 ## Sidebar
@@ -35,39 +49,25 @@
 ## Word Wrap/Ruler
 ## Spelling/Dictionary
 
-# Find
-## Intra-File Find
-Find, next, previous, incremental
-## Replace
-## Quick Find
-Find, find all, add next
-## Use Selection for Find/Replace
-## Find in Files
-## Find Results
-
-# Selection
-(largely vim)
-
-# Edit
-(largely vim
-## Undo
-## Cut, Copy, Paste
+# Goto
+## Anything
+## Symbol
+## Definition
 ## Line
-## Comment
-## Text
-## Tag
-## Mark
-## Code Folding
-## Convert Case
-## Wrap
-## Show Completions
-## Special Characters
+## Jump Back/Forward
+## Previous Change/Next Change
+## Switch File
+### Stack
+## Scroll
+## Bookmarks
+## Jump to Matching Bracket
 
-# File
-## Save, Open, Close
-## Revert
+# Tools
+## Command Palette
+## Git
+## Code Snippets
 
-# Preferences
-## Settings
+# Project
+## Workspace
 
-## Packages
+# Packages
